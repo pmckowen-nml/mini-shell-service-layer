@@ -1,5 +1,7 @@
 # mini-shell (service-layer design)
 
+[![Tests](https://github.com/pmckowen-nml/mini-shell-service-layer/actions/workflows/test.yml/badge.svg)](https://github.com/pmckowen-nml/mini-shell-service-layer/actions/workflows/test.yml)
+
 This is an alternative design of [mini-shell](https://github.com/pmckowen-nml/mini-shell).
 It separates command policy (a service layer) from operating-system effects (an
 injected adapter), so the policy can be tested with a fake. The main version is in
