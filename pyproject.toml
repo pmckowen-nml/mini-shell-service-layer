@@ -1,0 +1,25 @@
+[project]
+name = "mini-shell"
+version = "0.1.0"
+description = "An interactive shell for running programs on PATH"
+requires-python = ">=3.11"
+dependencies = ["click>=8.2,<9"]
+
+[project.scripts]
+mini-shell = "mini_shell.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-cov>=6", "mypy>=1.14", "ruff>=0.11"]
+
+[tool.mypy]
+strict = true
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]
